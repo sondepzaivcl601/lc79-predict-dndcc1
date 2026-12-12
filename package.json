@@ -1,0 +1,12 @@
+{
+  "name": "lc79-predict-api",
+  "version": "1.0.0",
+  "description": "API du doan LC79 - chi route /api/lc79/predict",
+  "main": "lc79.js",
+  "scripts": {
+    "start": "node lc79.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
